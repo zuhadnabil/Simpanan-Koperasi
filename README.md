@@ -16,6 +16,7 @@ Versi paket PHP yang tepat dipasang dari `composer.lock` saat menjalankan `compo
 
 Buka Command Prompt / cmd, ketik cd ../.. untuk mundur ke C lalu cd laragon/www untuk masuk ke folder dari laragon.
 masukkan perintah dibawah ini untuk clone repositori
+
 ```powershell
 git clone https://github.com/zuhadnabil/Simpanan-Koperasi.git
 ```
