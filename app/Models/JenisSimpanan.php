@@ -24,6 +24,9 @@ class JenisSimpanan extends Model
         ];
     }
 
+    /**
+     * @return HasMany<TransaksiSimpanan, $this>
+     */
     public function transaksi(): HasMany
     {
         return $this->hasMany(TransaksiSimpanan::class, 'jenis_simpanan_id');

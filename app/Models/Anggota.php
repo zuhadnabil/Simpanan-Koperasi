@@ -17,6 +17,9 @@ class Anggota extends Model
         'status',
     ];
 
+    /**
+     * @return HasMany<TransaksiSimpanan, $this>
+     */
     public function transaksi(): HasMany
     {
         return $this->hasMany(TransaksiSimpanan::class, 'anggota_id');

@@ -77,7 +77,7 @@ class DatabaseSeeder extends Seeder
 
         // 4. Transaksi Awal Simulasi
         TransaksiSimpanan::create([
-            'no_transaksi' => 'TRX-' . now()->format('Ymd') . '0001',
+            'no_transaksi' => 'TRX-'.now()->format('Ymd').'0001',
             'anggota_id' => $budi->id,
             'jenis_simpanan_id' => $sukarela->id,
             'tanggal' => now()->toDateString(),
@@ -87,7 +87,7 @@ class DatabaseSeeder extends Seeder
         ]);
 
         TransaksiSimpanan::create([
-            'no_transaksi' => 'TRX-' . now()->format('Ymd') . '0002',
+            'no_transaksi' => 'TRX-'.now()->format('Ymd').'0002',
             'anggota_id' => $siti->id,
             'jenis_simpanan_id' => $pokok->id,
             'tanggal' => now()->toDateString(),

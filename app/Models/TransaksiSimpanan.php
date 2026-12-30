@@ -27,11 +27,17 @@ class TransaksiSimpanan extends Model
         ];
     }
 
+    /**
+     * @return BelongsTo<Anggota, $this>
+     */
     public function anggota(): BelongsTo
     {
         return $this->belongsTo(Anggota::class, 'anggota_id');
     }
 
+    /**
+     * @return BelongsTo<JenisSimpanan, $this>
+     */
     public function jenisSimpanan(): BelongsTo
     {
         return $this->belongsTo(JenisSimpanan::class, 'jenis_simpanan_id');
